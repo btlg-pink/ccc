@@ -1,0 +1,54 @@
+// ===== キャラ（もり風ゆるかわ） =====
+
+// 体（ピンク）
+ctx.fillStyle = "#ff8fb1";
+ctx.beginPath();
+ctx.arc(player.x+20, player.y+22, 18, 0, Math.PI*2);
+ctx.fill();
+
+// 顔（白）
+ctx.fillStyle = "#fff";
+ctx.beginPath();
+ctx.arc(player.x+20, player.y+20, 13, 0, Math.PI*2);
+ctx.fill();
+
+// 目
+ctx.fillStyle = "#000";
+ctx.beginPath(); ctx.arc(player.x+15, player.y+18, 2.5, 0, Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(player.x+25, player.y+18, 2.5, 0, Math.PI*2); ctx.fill();
+
+// ハイライト（目キラキラ）
+ctx.fillStyle = "#fff";
+ctx.beginPath(); ctx.arc(player.x+16, player.y+17, 1, 0, Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(player.x+26, player.y+17, 1, 0, Math.PI*2); ctx.fill();
+
+// 口（にこ）
+ctx.strokeStyle = "#ff69b4";
+ctx.lineWidth = 2;
+ctx.beginPath();
+ctx.arc(player.x+20, player.y+22, 5, 0, Math.PI);
+ctx.stroke();
+
+// ほっぺ
+ctx.fillStyle = "#ffc0cb";
+ctx.beginPath(); ctx.arc(player.x+10, player.y+22, 3, 0, Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(player.x+30, player.y+22, 3, 0, Math.PI*2); ctx.fill();
+
+// リボン🎀
+ctx.fillStyle = "#ff69b4";
+// 左
+ctx.beginPath();
+ctx.moveTo(player.x+12, player.y+5);
+ctx.lineTo(player.x+5, player.y+12);
+ctx.lineTo(player.x+15, player.y+12);
+ctx.fill();
+// 右
+ctx.beginPath();
+ctx.moveTo(player.x+28, player.y+5);
+ctx.lineTo(player.x+35, player.y+12);
+ctx.lineTo(player.x+25, player.y+12);
+ctx.fill();
+// 中央
+ctx.beginPath();
+ctx.arc(player.x+20, player.y+10, 3, 0, Math.PI*2);
+ctx.fill();
